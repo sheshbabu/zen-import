@@ -5,6 +5,7 @@ Scripts to convert exports from other services into Markdown files importable by
 ## Importers
 
 - Day One — converts a Day One JSON export to Markdown
+- Apple Journal — converts an Apple Journal HTML export to Markdown
 
 ## Output format
 
